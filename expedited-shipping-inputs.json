@@ -1,0 +1,178 @@
+{
+  "central_entity": {
+    "canonical_query": "expedited shipping",
+    "macro_context": "Help merchants and shoppers understand what expedited shipping is, what it costs, how fast it is, when to use it, and how to set it up",
+    "intent_type": "explainer"
+  },
+  "secondary_queries": [
+    "what is expedited shipping",
+    "expedited shipping meaning",
+    "what does expedited shipping mean",
+    "expedited shipping definition",
+    "define expedited shipping",
+    "what's expedited shipping",
+    "whats expedited shipping",
+    "expedited shipping service",
+    "expedited shipping services",
+    "shipping expedited",
+    "expediting shipping"
+  ],
+  "supplementary_queries": [
+    {"query": "how long does expedited shipping take", "micro_context_id": "speed", "sub_micro_context_id": null},
+    {"query": "how fast is expedited shipping", "micro_context_id": "speed", "sub_micro_context_id": null},
+    {"query": "how long is expedited shipping", "micro_context_id": "speed", "sub_micro_context_id": null},
+    {"query": "expedited shipping time", "micro_context_id": "speed", "sub_micro_context_id": null},
+    {"query": "expedited shipping cost", "micro_context_id": "cost", "sub_micro_context_id": null},
+    {"query": "how much is expedited shipping", "micro_context_id": "cost", "sub_micro_context_id": null},
+    {"query": "how much does expedited shipping cost", "micro_context_id": "cost", "sub_micro_context_id": null},
+    {"query": "cost of expedited shipping", "micro_context_id": "cost", "sub_micro_context_id": null},
+    {"query": "fedex expedited shipping", "micro_context_id": "carriers", "sub_micro_context_id": "fedex"},
+    {"query": "what is fedex expedited shipping", "micro_context_id": "carriers", "sub_micro_context_id": "fedex"},
+    {"query": "expedited shipping fedex", "micro_context_id": "carriers", "sub_micro_context_id": "fedex"},
+    {"query": "ups expedited shipping", "micro_context_id": "carriers", "sub_micro_context_id": "ups"},
+    {"query": "ups expedited shipping time", "micro_context_id": "carriers", "sub_micro_context_id": "ups"},
+    {"query": "expedited shipping ups", "micro_context_id": "carriers", "sub_micro_context_id": "ups"},
+    {"query": "usps expedited shipping", "micro_context_id": "carriers", "sub_micro_context_id": "usps"},
+    {"query": "expedited shipping usps", "micro_context_id": "carriers", "sub_micro_context_id": "usps"},
+    {"query": "standard vs expedited shipping", "micro_context_id": "comparison", "sub_micro_context_id": null},
+    {"query": "expedited shipping vs standard", "micro_context_id": "comparison", "sub_micro_context_id": null},
+    {"query": "express vs expedited shipping", "micro_context_id": "comparison", "sub_micro_context_id": null},
+    {"query": "expedited freight shipping", "micro_context_id": "variants", "sub_micro_context_id": "freight"},
+    {"query": "expedited international shipping", "micro_context_id": "variants", "sub_micro_context_id": "international"},
+    {"query": "international expedited shipping", "micro_context_id": "variants", "sub_micro_context_id": "international"},
+    {"query": "expedited domestic shipping", "micro_context_id": "variants", "sub_micro_context_id": "domestic"},
+    {"query": "expedited ground shipping", "micro_context_id": "variants", "sub_micro_context_id": "ground"},
+    {"query": "expedited car shipping", "micro_context_id": "variants", "sub_micro_context_id": "car"},
+    {"query": "is expedited shipping worth it", "micro_context_id": "use_cases", "sub_micro_context_id": null},
+    {"query": "how does expedited shipping work", "micro_context_id": "how_to", "sub_micro_context_id": null},
+    {"query": "expedited shipping options", "micro_context_id": "how_to", "sub_micro_context_id": null},
+    {"query": "expedited shipping company", "micro_context_id": "how_to", "sub_micro_context_id": null},
+    {"query": "expedited shipping companies", "micro_context_id": "how_to", "sub_micro_context_id": null}
+  ],
+  "micro_contexts": [
+    {
+      "id": "speed",
+      "h2_label": "How Fast is Expedited Shipping?",
+      "type": "query_clustered",
+      "sub_micro_contexts": []
+    },
+    {
+      "id": "cost",
+      "h2_label": "How Much Does Expedited Shipping Cost?",
+      "type": "query_clustered",
+      "sub_micro_contexts": []
+    },
+    {
+      "id": "carriers",
+      "h2_label": "Expedited Shipping by Carrier: USPS, UPS, FedEx, DHL",
+      "type": "query_clustered",
+      "sub_micro_contexts": [
+        {"id": "usps", "h3_label": "USPS expedited shipping"},
+        {"id": "ups", "h3_label": "UPS expedited shipping"},
+        {"id": "fedex", "h3_label": "FedEx expedited shipping"}
+      ]
+    },
+    {
+      "id": "comparison",
+      "h2_label": "Expedited Shipping vs. Standard Shipping",
+      "type": "direct_comparison",
+      "sub_micro_contexts": []
+    },
+    {
+      "id": "use_cases",
+      "h2_label": "Reasons to Use Expedited Shipping",
+      "type": "evergreen",
+      "sub_micro_contexts": []
+    },
+    {
+      "id": "how_to",
+      "h2_label": "How to Set Up Expedited Shipping for Your Store",
+      "type": "evergreen",
+      "sub_micro_contexts": []
+    }
+  ],
+  "contextual_borders": [
+    {"between": ["main_content", "speed"], "transition_query": "how fast can expedited shipping actually deliver", "suggested_h2_heading": "How fast can expedited shipping actually deliver?"},
+    {"between": ["speed", "cost"], "transition_query": "is the speed of expedited shipping worth the cost", "suggested_h2_heading": "Is the speed of expedited shipping worth the cost?"},
+    {"between": ["cost", "carriers"], "transition_query": "which carrier offers the best expedited shipping value", "suggested_h2_heading": "Which carrier offers the best expedited shipping value?"},
+    {"between": ["carriers", "comparison"], "transition_query": "how does expedited shipping compare to standard or express", "suggested_h2_heading": "How does expedited shipping compare to standard or express shipping?"},
+    {"between": ["comparison", "use_cases"], "transition_query": "when should a merchant offer expedited shipping", "suggested_h2_heading": "When should a merchant offer expedited shipping?"},
+    {"between": ["use_cases", "how_to"], "transition_query": "how do you set up expedited shipping for an online store", "suggested_h2_heading": "How do you set up expedited shipping for an online store?"}
+  ],
+  "context_terms": [
+    "ground shipping",
+    "standard shipping",
+    "premium shipping",
+    "delivery time",
+    "transit time",
+    "business days",
+    "next-day delivery",
+    "overnight delivery",
+    "2-day shipping",
+    "3-day shipping",
+    "same-day delivery",
+    "carrier",
+    "courier",
+    "service tier",
+    "shipping cost",
+    "processing time",
+    "customs clearance",
+    "tracking",
+    "insurance",
+    "branded tracking",
+    "label generation",
+    "rate comparison",
+    "shipping options",
+    "priority shipping",
+    "express delivery",
+    "domestic shipping",
+    "international shipping",
+    "freight shipping"
+  ],
+  "topical_entries": [
+    {"label": "Definition of expedited shipping", "becomes_micro_context": null},
+    {"label": "Service tiers (same-day, next-day, 2-day, 3-day)", "becomes_micro_context": "speed"},
+    {"label": "Transit time ranges", "becomes_micro_context": "speed"},
+    {"label": "Cost ranges and factors", "becomes_micro_context": "cost"},
+    {"label": "Carrier-specific options (USPS, UPS, FedEx)", "becomes_micro_context": "carriers"},
+    {"label": "Expedited vs standard vs express comparison", "becomes_micro_context": "comparison"},
+    {"label": "When to use expedited (use cases)", "becomes_micro_context": "use_cases"},
+    {"label": "Setup process for ecommerce", "becomes_micro_context": "how_to"},
+    {"label": "Tracking and insurance for expedited", "becomes_micro_context": null},
+    {"label": "International expedited options", "becomes_micro_context": null},
+    {"label": "Processing time vs transit time", "becomes_micro_context": null}
+  ],
+  "main_entities": [
+    "USPS",
+    "UPS",
+    "FedEx",
+    "DHL",
+    "USPS Priority Mail",
+    "USPS Priority Mail Express",
+    "UPS Next Day Air",
+    "UPS Next Day Air Saver",
+    "UPS Second Day Air",
+    "UPS Worldwide Expedited",
+    "FedEx Priority Overnight",
+    "FedEx Standard Overnight",
+    "FedEx Express",
+    "DHL Express",
+    "Easyship",
+    "Amazon"
+  ],
+  "residual_queries": [
+    "what is expedited shipping",
+    "how long does expedited shipping take",
+    "how long do expedited orders take",
+    "is 2-day shipping considered expedited",
+    "is expedited shipping worth it",
+    "standard vs expedited shipping",
+    "express vs expedited shipping",
+    "what is rush shipping",
+    "free expedited shipping",
+    "expedited shipping from china",
+    "expedited shipping from outside us",
+    "what is expedited trucking",
+    "what is expedited freight"
+  ]
+}

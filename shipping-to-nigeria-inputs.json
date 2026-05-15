@@ -1,0 +1,189 @@
+{
+  "central_entity": {
+    "canonical_query": "shipping to nigeria",
+    "macro_context": "Help users plan and execute parcel/cargo shipping to Nigeria — choose carrier, estimate cost and time, comply with customs rules"
+  },
+  "secondary_queries": [
+    "shipping to nigeria from usa",
+    "ship to nigeria",
+    "shipment to nigeria",
+    "shipping from usa to nigeria",
+    "ship to nigeria from usa",
+    "send package to nigeria",
+    "send package to nigeria from usa",
+    "send parcel to nigeria"
+  ],
+  "supplementary_queries": [
+    {"query": "shipping from usa to nigeria cost", "micro_context_id": "cost", "sub_micro_context_id": null},
+    {"query": "shipping cost from usa to nigeria", "micro_context_id": "cost", "sub_micro_context_id": null},
+    {"query": "how much does it cost to ship to nigeria", "micro_context_id": "cost", "sub_micro_context_id": null},
+    {"query": "how much to ship to nigeria", "micro_context_id": "cost", "sub_micro_context_id": null},
+    {"query": "cost of shipping to nigeria", "micro_context_id": "cost", "sub_micro_context_id": null},
+    {"query": "cheapest way to ship to nigeria", "micro_context_id": "cost", "sub_micro_context_id": "cheapest"},
+    {"query": "cheapest shipping company from usa to nigeria", "micro_context_id": "cost", "sub_micro_context_id": "cheapest"},
+    {"query": "shipping from usa to nigeria takes how many days", "micro_context_id": "time", "sub_micro_context_id": null},
+    {"query": "dhl shipping to nigeria", "micro_context_id": "carriers", "sub_micro_context_id": "dhl"},
+    {"query": "dhl shipping from usa to nigeria", "micro_context_id": "carriers", "sub_micro_context_id": "dhl"},
+    {"query": "dhl shipping cost to nigeria", "micro_context_id": "carriers", "sub_micro_context_id": "dhl"},
+    {"query": "dhl to nigeria", "micro_context_id": "carriers", "sub_micro_context_id": "dhl"},
+    {"query": "ups shipping to nigeria", "micro_context_id": "carriers", "sub_micro_context_id": "ups"},
+    {"query": "best shipping company from usa to nigeria", "micro_context_id": "carriers", "sub_micro_context_id": null},
+    {"query": "shipping company to nigeria", "micro_context_id": "carriers", "sub_micro_context_id": null},
+    {"query": "shipping companies to nigeria", "micro_context_id": "carriers", "sub_micro_context_id": null},
+    {"query": "shipping to lagos nigeria", "micro_context_id": "destination", "sub_micro_context_id": "lagos"},
+    {"query": "shipping to nigeria from houston", "micro_context_id": "origin_city", "sub_micro_context_id": null},
+    {"query": "shipping to nigeria from chicago", "micro_context_id": "origin_city", "sub_micro_context_id": null},
+    {"query": "shipping to nigeria from dallas", "micro_context_id": "origin_city", "sub_micro_context_id": null},
+    {"query": "ship to nigeria from houston", "micro_context_id": "origin_city", "sub_micro_context_id": null},
+    {"query": "ship to nigeria from atlanta", "micro_context_id": "origin_city", "sub_micro_context_id": null},
+    {"query": "shipping company to nigeria near me", "micro_context_id": "origin_city", "sub_micro_context_id": null},
+    {"query": "shipping to nigeria near me", "micro_context_id": "origin_city", "sub_micro_context_id": null},
+    {"query": "air freight to nigeria", "micro_context_id": "service_type", "sub_micro_context_id": "air"},
+    {"query": "air cargo to nigeria", "micro_context_id": "service_type", "sub_micro_context_id": "air"},
+    {"query": "container shipping to nigeria", "micro_context_id": "service_type", "sub_micro_context_id": "sea"},
+    {"query": "shipping container to nigeria", "micro_context_id": "service_type", "sub_micro_context_id": "sea"},
+    {"query": "shipping container to nigeria from usa", "micro_context_id": "service_type", "sub_micro_context_id": "sea"},
+    {"query": "barrel shipping to nigeria", "micro_context_id": "service_type", "sub_micro_context_id": "barrel"},
+    {"query": "car shipping to nigeria", "micro_context_id": "service_type", "sub_micro_context_id": "car"},
+    {"query": "cargo to nigeria", "micro_context_id": "service_type", "sub_micro_context_id": null},
+    {"query": "cargo to nigeria near me", "micro_context_id": "service_type", "sub_micro_context_id": null},
+    {"query": "how to ship to nigeria", "micro_context_id": "howto", "sub_micro_context_id": null},
+    {"query": "how to ship to nigeria from usa", "micro_context_id": "howto", "sub_micro_context_id": null},
+    {"query": "how to send package to nigeria from usa", "micro_context_id": "howto", "sub_micro_context_id": null},
+    {"query": "buy from us ship to nigeria", "micro_context_id": "howto", "sub_micro_context_id": null}
+  ],
+  "micro_contexts": [
+    {
+      "id": "cost",
+      "h2_label": "How Much Does It Cost to Ship to Nigeria?",
+      "sub_micro_contexts": [
+        {"id": "cheapest", "h3_label": "Cheapest option"}
+      ]
+    },
+    {
+      "id": "time",
+      "h2_label": "How Long Does Shipping to Nigeria Take?",
+      "sub_micro_contexts": []
+    },
+    {
+      "id": "customs",
+      "h2_label": "Customs Requirements for Shipping to Nigeria",
+      "sub_micro_contexts": [
+        {"id": "documents", "h3_label": "Required documents"},
+        {"id": "duties", "h3_label": "Duties and taxes overview"},
+        {"id": "prohibited", "h3_label": "Restricted and prohibited goods"}
+      ]
+    },
+    {
+      "id": "howto",
+      "h2_label": "How to Ship to Nigeria in 7 Steps",
+      "sub_micro_contexts": []
+    },
+    {
+      "id": "carriers",
+      "h2_label": "Best Couriers for Shipping to Nigeria",
+      "sub_micro_contexts": []
+    }
+  ],
+  "contextual_borders": [
+    {
+      "between": ["cost", "time"],
+      "transition_query": "does shipping cost change with delivery speed",
+      "suggested_h2_heading": "Does shipping cost change with delivery speed?"
+    },
+    {
+      "between": ["time", "customs"],
+      "transition_query": "how do customs delays affect transit time",
+      "suggested_h2_heading": "How do customs delays affect transit time?"
+    },
+    {
+      "between": ["customs", "howto"],
+      "transition_query": "how do you complete customs paperwork to nigeria",
+      "suggested_h2_heading": "How do you complete the customs paperwork for shipping to Nigeria?"
+    },
+    {
+      "between": ["howto", "carriers"],
+      "transition_query": "which courier should you choose for shipping to nigeria",
+      "suggested_h2_heading": "Which courier should you choose for shipping to Nigeria?"
+    }
+  ],
+  "context_terms": [
+    "shipping rates",
+    "customs duties",
+    "VAT",
+    "de minimis",
+    "CIF",
+    "FOB",
+    "DDP",
+    "DDU",
+    "NICIS II",
+    "Form M",
+    "PAAR",
+    "SONCAP",
+    "HS code",
+    "commercial invoice",
+    "packing list",
+    "bill of lading",
+    "air waybill",
+    "dimensional weight",
+    "chargeable weight",
+    "transit time",
+    "import duty",
+    "prohibited goods",
+    "branded tracking",
+    "landed cost",
+    "ecommerce",
+    "flat rate",
+    "express courier",
+    "postal service"
+  ],
+  "topical_entries": [
+    {"label": "Cost breakdown", "becomes_micro_context": "cost"},
+    {"label": "Cheapest option", "becomes_micro_context": "cost"},
+    {"label": "Transit time by service tier", "becomes_micro_context": "time"},
+    {"label": "Customs requirements", "becomes_micro_context": "customs"},
+    {"label": "Required documents", "becomes_micro_context": "customs"},
+    {"label": "Prohibited goods", "becomes_micro_context": "customs"},
+    {"label": "Duties and VAT rates", "becomes_micro_context": "customs"},
+    {"label": "DDP vs DDU", "becomes_micro_context": "cost"},
+    {"label": "Step-by-step how-to", "becomes_micro_context": "howto"},
+    {"label": "Carrier comparison", "becomes_micro_context": "carriers"},
+    {"label": "Best courier per shipment profile", "becomes_micro_context": "carriers"}
+  ],
+  "main_entities": [
+    "USPS",
+    "DHL",
+    "FedEx",
+    "UPS",
+    "DHL Express",
+    "DHL Express Worldwide",
+    "FedEx International Priority",
+    "FedEx International Economy",
+    "USPS First-Class Package International",
+    "USPS Priority Mail International",
+    "USPS Priority Mail Express International",
+    "UPS Worldwide Saver",
+    "UPS Worldwide Expedited",
+    "NIPOST",
+    "Nigeria Customs Service",
+    "NAFDAC",
+    "Lagos",
+    "Abuja",
+    "Port Harcourt",
+    "Easyship"
+  ],
+  "residual_queries": [
+    "what is the cheapest way to ship to nigeria",
+    "how long does it take to ship from the usa to nigeria",
+    "do i need to pay customs duties to ship to nigeria",
+    "what documents do i need to ship to nigeria",
+    "can i ship pharmaceuticals to nigeria",
+    "what is the cheapest courier from the us to nigeria for ecommerce",
+    "how does ddp shipping work to nigeria",
+    "can i ship to nigeria from countries other than the usa",
+    "shipping from usa to nigeria takes how many days",
+    "temu shipping to nigeria",
+    "shein shipping to nigeria",
+    "amazon shipping to nigeria"
+  ]
+}
